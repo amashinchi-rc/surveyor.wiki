@@ -55,7 +55,7 @@ If your EDR platform is Carbon Black Response, name your credential file
 Enterprise, name the file `credentials.psc`.
 
 Unless otherwise specified with `--profile`, Surveyor uses the credentials and
-URL provided by the `[default]` field.
+URL provided by the `[default]` header.
 
 ## Save your Microsoft Defender for Endpoint API credentials
 
@@ -68,8 +68,20 @@ information from Defender:
 
 Detailed instructions on creating and saving these credentials can be found
 [here](https://docs.microsoft.com/en-us/microsoft-365/security/defender-endpoint/exposed-apis-create-app-webapp?view=o365-worldwide).
+**Tip:** Be sure to enable `AdvancedQuery.Read.All` in the API permissions.
 
-Be sure to enable `AdvancedQuery.Read.All` in the API permissions.
+Save your credentials in an INI file like the following:
+
+```ini
+[default]
+tenantId=<ID>
+appId=<ID>
+appSecret=<key>
+```
+
+When you run Surveyor, specify the path of the INI file with the `--creds`
+option. Note that unless otherwise specified with `--profile`, Surveyor uses the
+credentials and URL provided by the `[default]` header.
 
 ## Run Surveyor
 
