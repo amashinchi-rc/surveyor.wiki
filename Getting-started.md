@@ -50,7 +50,7 @@ following locations:
 - `~/.carbonblack/`
 - `/[current working directory]/.carbonblack/`
 
-If your EDR platform is Carbon Black Response, name your credential file
+If your EDR platform is VMware Carbon Black EDR (formerly known as Carbon Black Response), name your credential file
 `credentials.response`. If your platform is VMware Carbon Black Cloud
 Enterprise, name the file `credentials.psc`.
 
